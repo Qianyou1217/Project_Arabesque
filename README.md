@@ -5,6 +5,16 @@ A typeface revival of fonts durand & cie and other 20th century french publisher
 
 ### Washington
 
+Finish research and finding typeface. Haven't start to creating digital font. 
+
+### Unidentified font from D. & F. 7583 (Durand and Cie.) and D. & F. 9569
+
+Research started.
+
+### Unidentified font from D. & F. 7583 and D. & F. 9794
+
+Research started.
+
 ## Fonts
 
 ### Washington
