@@ -9,11 +9,11 @@ Finish research and finding typeface. Haven't start to creating digital font.
 
 ### Unidentified font from D. & F. 7583 (Durand and Cie.) and D. & F. 9569
 
-Research started.
+Research started, no result. 
 
 ### Unidentified font from D. & F. 7583 and D. & F. 9794
 
-Research started.
+Research started, no result. 
 
 ## Fonts
 
