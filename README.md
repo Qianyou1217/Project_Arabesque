@@ -1,9 +1,15 @@
 # PROJECT ARABESQUE
 A typeface revival of fonts durand & cie and other 20th century french publisher use.
 
-## Washington
+## Develop progress
 
-### Source
+### Washington
+
+## Fonts
+
+### Washington
+
+#### Source
 
 * [A desk book of printing types; to which is appended a condensed catalogue and price list of printing machinery and materials](https://archive.org/details/deskbookofprinti00amer/page/444/mode/2up)
 * [Job room type faces](https://upload.wikimedia.org/wikipedia/commons/e/ec/Job_room_type_faces_%28IA_123459_1904%29.pdf#page=90)
