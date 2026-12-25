@@ -1,5 +1,5 @@
 # PROJECT ARABESQUE
-A typeface revival of fonts durand & cie and other 20th century french publisher use.
+A digital revival of multiple typefaces Durand & Cie used as display font.
 
 ## Develop progress
 
