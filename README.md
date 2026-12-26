@@ -7,9 +7,15 @@ A digital revival of multiple typefaces Durand & Cie used as display font.
 
 Finish research and finding typeface. Digitalize started.
 
+### QH Ornements
+
+Planed, after QH Agave and other font in series. 
+
 ***
 
 ## QH Agave
+
+A typeface from 1886. 
 
 ### Original Typeface
 
@@ -17,6 +23,10 @@ Finish research and finding typeface. Digitalize started.
 * Designer: Gustav F. Schroeder (1861–?)
 * Foundry: Central Type Foundry
 * Year: 1886
+
+## QH Ornements
+
+Ornaments from Durand & Cie sheet music. 
 
 ***
 
