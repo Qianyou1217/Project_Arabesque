@@ -3,17 +3,17 @@ A digital revival of multiple typefaces Durand & Cie used as display font.
 
 ## Develop progress
 
-### QH Agave
+### QH Épine
 
 Finish research and finding typeface. Digitalize started.
 
 ### QH Ornements
 
-Planed, after QH Agave and other typeface in series. 
+Planed, after QH Épine and other typeface in series. 
 
 ***
 
-## QH Agave
+## QH Épine
 
 A typeface from 1886. 
 
