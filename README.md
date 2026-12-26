@@ -9,7 +9,7 @@ Finish research and finding typeface. Digitalize started.
 
 ### QH Ornements
 
-Planed, after QH Agave and other font in series. 
+Planed, after QH Agave and other typeface in series. 
 
 ***
 
