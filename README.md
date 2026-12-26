@@ -5,7 +5,7 @@ A digital revival of multiple typefaces Durand & Cie used as display font.
 
 ### QH Agave
 
-Finish research and finding typeface. Haven't start to creating digital font. 
+Finish research and finding typeface. Digitalize started.
 
 ***
 
