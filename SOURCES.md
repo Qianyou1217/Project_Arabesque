@@ -45,5 +45,5 @@
     * Place of publication: Washington, D.C.
     * Publisher: U.S. Government Printing Office
     * Digital source: Internet Archive
-* Contributor: U.S. Government Printing Office
-* Copyright status: Public domain in the United States
+    * Contributor: U.S. Government Printing Office
+    * Copyright status: Public domain in the United States
