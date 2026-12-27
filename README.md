@@ -31,4 +31,4 @@ Ornaments from Durand & Cie sheet music.
 ***
 
 ## LICENSE
-Licensed under [SIL Open Font License 1.1](LICENSE.txt). 
+Licensed under [SIL Open Font License 1.1](OFL.txt). 
