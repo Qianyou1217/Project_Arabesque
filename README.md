@@ -31,4 +31,4 @@ Ornaments from Durand & Cie sheet music.
 ***
 
 ## LICENSE
-© 2027 Qianyou Huang. Licensed under [SIL Open Font License 1.1](LICENSE.txt). 
+Licensed under [SIL Open Font License 1.1](LICENSE.txt). 
