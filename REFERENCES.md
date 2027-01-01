@@ -1,7 +1,6 @@
 # QH Épine
 
 *  [The Seventeenth Book of Specimens from the Cincinnati Type Foundry](https://www.galleyrack.com/images/artifice/letters/press/noncomptype/typography/cincinnati/cincinnati-1888-17th-ed-google-hathi-nyp-33433006348324-png.pdf)
-    * Edition: Compact Edition
     * Year of publication: 1888
     * Place of publication: Cincinnati, Ohio
     * Publisher: Cincinnati Type Foundry
@@ -23,6 +22,10 @@
     * Digital source: Internet Archive
     * Copyright status: Public domain in the United States
     * Rights statement: [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/)
+
+* [Collective Specimen Book](https://www.galleyrack.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-smallpart-323-washington-series-central-type-foundry-publicdomain.pdf)
+   * Year of publication: 1895/1896
+   * Place of publication
 
 * [Specimens of the job division type, Government Printing Office.](https://archive.org/details/specimensofjobdi00unit/page/97/mode/1up)
     * Year of publication: 1897
