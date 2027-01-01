@@ -45,7 +45,7 @@
     * Credit line: Library of Congress
     * Copyright status: Public domain in the United States
 
-*[Specimens of type, borders, ornaments, brass rules and cuts, etc. : catalogue of printing machinery and materials, wood goods, etc](https://archive.org/details/specimensoftypeb00amer/page/410/mode/2up)
+* [Specimens of type, borders, ornaments, brass rules and cuts, etc. : catalogue of printing machinery and materials, wood goods, etc](https://archive.org/details/specimensoftypeb00amer/page/410/mode/2up)
    * Year of publication: 1897
    * Place of publication: Chicago, Illinois
    * Creators: American Type Founders Company
