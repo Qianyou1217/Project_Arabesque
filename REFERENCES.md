@@ -25,7 +25,17 @@
 
 * [Collective Specimen Book](https://www.galleyrack.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-smallpart-323-washington-series-central-type-foundry-publicdomain.pdf)
    * Year of publication: 1895/1896
-   * Place of publication
+   * Place of publication: Philadelphia, Pennsylvania
+   * Creators: American Type Founders Company
+   * Digital source: Internet Archive
+   * Copyright status: public domain in the United State
+
+* [Specimens of printing types](https://archive.org/details/specimensofprint00amerrich/page/280/mode/2up)
+   * Year of publication: 1897
+   * Place of publication: New York
+   * Creators: American Type Founders Company
+   * Digital source: Internet Archive
+   * Copyright status: public domain in the United State
 
 * [Specimens of the job division type, Government Printing Office.](https://archive.org/details/specimensofjobdi00unit/page/97/mode/1up)
     * Year of publication: 1897
@@ -34,6 +44,13 @@
     * Digital source: Internet Archive
     * Credit line: Library of Congress
     * Copyright status: Public domain in the United States
+
+*[Specimens of type, borders, ornaments, brass rules and cuts, etc. : catalogue of printing machinery and materials, wood goods, etc](https://archive.org/details/specimensoftypeb00amer/page/410/mode/2up)
+   * Year of publication: 1897
+   * Place of publication: Chicago, Illinois
+   * Creators: American Type Founders Company
+   * Digital source: Internet Archive
+   * Copyright status: public domain in the United States
 
 * [A desk book of printing types; to which is appended a condensed catalogue and price list of printing machinery and materials](https://www.loc.gov/resource/gdcmassbookdig.deskbookofprinti00amer/?sp=446&st=image)
     * Year of publication: 1898
