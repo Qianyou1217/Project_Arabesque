@@ -1,4 +1,34 @@
-# QH Èpine
+# PROJECT ARABESQUE
+A digital revival of multiple typefaces Durand & Cie used as display font.
 
-## Development
-Finish research and collecting specimens, digitalize started, still looking for J, Q, X, Z, f, j, m, q, v, w, x, z, 9, 0
+## Develop progress
+
+### QH Épine
+
+Finish research and finding typeface. Digitalize started.
+
+### QH Ornements
+
+Planed, after QH Épine and other typeface in series. 
+
+***
+
+## QH Épine
+
+A typeface from 1886. 
+
+### Original Typeface
+
+* Original name: Washing
+* Designer: Gustav F. Schroeder (1861–?)
+* Foundry: Central Type Foundry
+* Year: 1886
+
+## QH Ornements
+
+Ornaments from Durand & Cie sheet music. 
+
+***
+
+## LICENSE
+Licensed under [SIL Open Font License 1.1](OFL.txt). 
